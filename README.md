@@ -127,6 +127,7 @@ I believe in continuous learning, creativity, and turning challenges into opport
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
 </a>
 
+[![GITHUB](https://img.shields.io/badge/Github-000000?style=for-the-badge&logo=github&logoColor=00FF88)](https://github.com/Akanksha8081)
 <br/><br/>
 
 **💗 Let's Connect and Grow Together!**
